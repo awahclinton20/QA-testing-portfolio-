@@ -1,0 +1,10 @@
+# Checkout & Forms Test Cases
+
+| ID | Scenario | Preconditions | Steps | Expected Result | Priority |
+| --- | --- | --- | --- | --- | --- |
+| TC-01 | Valid form submission | User is on the contact/inquiry form | Fill all required fields with valid data; click Submit | Confirmation message displays; submission succeeds | High |
+| TC-02 | Required fields validation | Form is empty | Click Submit without entering data | Inline validation errors appear on required fields; form is not submitted | High |
+| TC-03 | Invalid email format | User is on the form | Enter `invalid-email` in email field; click Submit | Email validation error displays; submission blocked | Medium |
+| TC-04 | Checkout with valid cart | Cart has at least one item | Open checkout; enter valid shipping & payment details; confirm order | Order confirmation screen shows; cart clears | High |
+| TC-05 | Checkout with empty cart | Cart has zero items | Navigate to checkout URL directly | User is redirected or shown an empty-cart message | Medium |
+| TC-06 | Mobile viewport layout | Browser or device at 375px width | Load checkout & form pages; scroll and tap inputs | No horizontal overflow; buttons and fields are tappable | Medium |
