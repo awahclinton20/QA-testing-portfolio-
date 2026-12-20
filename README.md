@@ -9,4 +9,4 @@ Manual & exploratory QA samples covering web flows, mobile responsiveness, and A
 
 ## Contents
 - `test-cases/checkout-and-forms.md` — Functional & edge-case test scenarios
-- `bug-reports/sample-bugs.md` — Structured bug reports with reproduction steps & DevTools notes
+- `bug-reports/samples-bugs.md` — Structured bug reports with reproduction steps & DevTools notes
